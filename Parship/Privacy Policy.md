@@ -1,7 +1,7 @@
 Politique de protection des données pour l’utilisation de Parship – France
 ==========================================================================
 
-En vigueur : 24 juin 2026
+En vigueur : 15 décembre 2026
 
 Merci d’utiliser Parship ! Parship protège votre vie privée. La présente politique de confidentialité décrit la manière dont Parship collecte, utilise, divulgue et traite vos données personnelles, ainsi que les droits et choix dont vous disposez à l’égard de vos données personnelles.
 
@@ -9,7 +9,7 @@ Pour plus d’informations sur les options dont vous disposez concernant la prot
 
 Si vous résidez dans l’UE/Espace économique européen (EEE), veuillez consulter la section [Informations complémentaires pour les résidents de l’UE/EEE](https://www.parship.fr/privacypolicy/#pp14). Vous y trouverez des informations sur vos droits au titre du Règlement général sur la protection des données (« RGPD »).
 
-Si vous résidez au Royaume-Uni, veuillez consulter la section [13.B. Informations complémentaires pour les résidents du Royaume-Uni](https://www.parship.fr/privacypolicy/#pp15). Vous y trouverez des informations sur vos droits au titre du Règlement général sur la protection des données, qui a été intégré dans le droit britannique conformément à l’article 3 de la loi britannique sur le retrait de l’Union européenne de 2018 (« UK GDPR »).
+Si vous résidez au Royaume-Uni, veuillez consulter la section [13.B. Informations complémentaires pour les résidents du Royaume-Uni](https://www.parship.fr/privacypolicy/#pp15). Vous y trouverez des informations sur vos droits au titre du Règlement général sur la protection des données, qui a été intégré dans le droit britannique conformément à l’article 3 de la loi britannique sur le retrait de l’Union européenne de 2018 (« UK GDPR »), ainsi qu’au titre du Data (Use and Access) Act 2025.
 
 Si vous résidez en Suisse, veuillez consulter la section [13.C. Informations complémentaires pour les personnes résidant en Suisse](https://www.parship.fr/privacypolicy/#pp16). Vous y trouverez des informations sur vos droits au titre de la nouvelle loi fédérale sur la protection des données (« nLPD »).
 
@@ -91,6 +91,12 @@ Comme décrit ci-dessous, nous pouvons collecter des données personnelles direc
 En outre, cela inclut toutes les autres informations que vous nous fournissez dans le cadre de la création ou de l’utilisation de votre profil, ou que vous transmettez par tout autre moyen via votre profil.
 
 *   **Achats, paiements et remboursements**. Lorsque vous effectuez un achat ou un paiement via nos services (par exemple, l’achat d’un abonnement Premium), nous collectons certaines informations nécessaires à cet effet. Cela inclut, par exemple, votre mode de paiement choisi, vos coordonnées bancaires, votre adresse de facturation et les détails de l’achat lui-même.
+*   **Données relatives à la vérification de l’âge (uniquement au UK).** Selon la méthode de vérification de l’âge choisie, les données à caractère personnel suivantes peuvent être traitées :
+    *   Les images du visage (selfies vidéo) et les données biométriques qui en sont dérivées,
+    *   Les photographies d’un document d’identité officiel et les informations qu’il contient nécessaires à la vérification de l’âge,
+    *   Les données de carte de crédit dans le cadre d’une méthode alternative de vérification de l’âge,
+    *   Le résultat de la vérification de l’âge.
+*   Le traitement des données biométriques repose exclusivement sur votre consentement explicite.
 *   **Communication et interaction**. Lorsque vous nous contactez ou contactez d’autres utilisateurs de Parship — par exemple par e-mail, par téléphone, via nos réseaux sociaux ou via nos sites web —, nous collectons et conservons les informations pertinentes. Cela s’applique également si vous vous abonnez à notre liste de diffusion, remplissez des formulaires, soumettez des avis ou des commentaires, ou publiez des messages dans des champs de commentaires, des blogs ou des forums accessibles au public qui sont exploités par Parship ou associés à Parship. Ce faisant, nous pouvons collecter et conserver vos coordonnées, vos messages et contributions ainsi que nos réponses à ceux-ci.
 *   **Informations à des fins marketing**. Si vous choisissez de recevoir des communications marketing de notre part, nous pouvons collecter votre nom, votre adresse e-mail, votre numéro de téléphone, vos préférences et, le cas échéant, des informations relatives à votre compte et à votre profil, notamment les services et fonctionnalités que vous utilisez. Si vous participez à des activités, offres, programmes, promotions ou concours spéciaux que nous proposons, nous pouvons également collecter certaines informations de contact supplémentaires, votre âge et d’autres informations requises par la loi. Si vous remportez une promotion ou un concours, nous pouvons également avoir besoin de collecter certaines informations fiscales et/ou des décharges et renonciations, selon la nature du prix.
 *   **Réponses et commentaires**. Si vous participez à des enquêtes, questionnaires, études ou initiatives similaires, que ce soit de manière anonyme ou avec vos coordonnées personnelles, par exemple pour évaluer la satisfaction des utilisateurs, nous collectons vos réponses, vos commentaires et toute autre information que vous nous fournissez dans le cadre de cette participation.
@@ -148,6 +154,10 @@ Nous traitons vos données personnelles afin de vous fournir Parship et de perme
 
 À ces fins, il peut être nécessaire que certaines données personnelles — telles que votre identifiant de profil, votre nom et certaines coordonnées sélectionnées — soient visibles par d’autres utilisateurs. La visibilité dépend des paramètres de protection des données que vous avez sélectionnés.
 
+Afin de déterminer des propositions de partenaires adaptées, nous utilisons également des techniques d’apprentissage automatique. À cette fin, nous traitons notamment des données relatives à votre âge, à votre sexe et au sexe du partenaire recherché, à vos revenus et à votre lieu de résidence, ainsi que des informations concernant les propositions de partenaires que vous recevez et la manière dont vous les évaluez.
+
+Nous utilisons également ces données pour le développement, l’entraînement, l’évaluation et l’amélioration des modèles de recommandation utilisés.
+
 À ces fins, Parship s’appuie sur la base juridique de l’**exécution du contrat** conformément à l’art. 6, paragraphe 1, point b du Règlement général sur la protection des données (RGPD), transposé en droit britannique par l’article 3 du UK Withdrawal Act 2018 (collectivement désignés sous le terme « RGPD »), et à l’art. 31, paragraphe 2, point b de la nouvelle loi fédérale suisse sur la protection des données (nLPD).
 
 **Localisation**
@@ -171,6 +181,26 @@ Cela comprend notamment :
 *   le respect des obligations légales en matière de preuve, de documentation et de conservation des données.
 
 À ces fins, Parship s’appuie sur les bases juridiques de l’exécution du contrat conformément à l’art. 6, paragraphe 1, point b du RGPD et du respect des obligations légales conformément à l’art. 6, paragraphe 1, point c du RGPD.
+
+**Vérification de l’âge (uniquement au UK)**
+
+Afin de protéger les enfants et les adolescents et de garantir que Parship est exclusivement utilisé par des personnes âgées de 18 ans ou plus, nous avons recours à différentes méthodes d’estimation et de vérification de l’âge.
+
+**Vérification de l’âge à l’aide de données biométriques**
+
+Avec votre consentement explicite, nous traitons des images de votre visage (selfies vidéo) et les données biométriques qui en sont dérivées afin d’estimer votre âge. Si une vérification supplémentaire s’avère nécessaire, nous pouvons comparer le scan de votre visage à la photographie figurant sur un document d’identité officiel afin de vérifier votre âge.
+
+Pour ce traitement, Parship se fonde sur votre consentement explicite conformément à l’article 6, paragraphe 1, point a), et à l’article 7 du UK GDPR, ainsi qu’à l’article 9, paragraphe 2, point a), du UK GDPR, dans la mesure où des catégories particulières de données à caractère personnel sont traitées.
+
+Vous pouvez retirer votre consentement à tout moment, avec effet pour l’avenir. Le retrait de votre consentement ne porte pas atteinte à la licéité du traitement effectué avant ce retrait.
+
+Vous trouverez de plus amples informations sur le traitement de vos données biométriques dans la notice d’information distincte relative au traitement des données biométriques, qui sera mise à votre disposition avant que vous ne donniez votre consentement.
+
+**Vérification alternative de l’âge par carte de crédit**
+
+Si vous ne souhaitez pas consentir au traitement de vos données biométriques, vous pouvez également faire vérifier votre âge au moyen d’une vérification par carte de crédit. À cette fin, les données de carte de crédit nécessaires à la vérification de l’âge sont traitées.
+
+Pour ce traitement, Parship se fonde sur notre intérêt légitime conformément à l’article 6, paragraphe 1, point f), du UK GDPR. Notre intérêt légitime consiste à protéger les enfants et les adolescents et à garantir que nos services sont exclusivement utilisés par des personnes majeures.
 
 **Analyse et amélioration de la qualité**
 
@@ -203,7 +233,17 @@ Nous traitons vos données personnelles afin de personnaliser le contenu que nou
 *   l’adaptation du contenu en fonction de la localisation, celle-ci étant déterminée sur la base du lieu de résidence que vous avez indiqué et de votre adresse IP,
 *   ainsi que la personnalisation de votre expérience utilisateur et de nos offres.
 
+**Personnalisation des prix**
+
+Nous pouvons également adapter individuellement les prix des abonnements payants. L’attribution des prix s’effectue de manière automatisée sur la base des informations fournies lors de l’inscription et dans le profil, ainsi que de données techniques. Selon le pays et la méthode utilisée, ces données peuvent notamment comprendre l’âge, les revenus, le sexe et l’appareil utilisé lors de l’inscription.
+
+Sur certains marchés, notamment actuellement pour Parship en Allemagne, l’attribution des prix fondée sur des règles est également soutenue par un modèle d’apprentissage automatique. Ce modèle prend en compte des informations supplémentaires, notamment concernant la région de résidence, le niveau de formation, la profession, la situation du ménage et la situation familiale, l’inscription, l’utilisation de notre service, ainsi que l’appareil et le navigateur utilisés. Le niveau de prix initialement déterminé peut ainsi être ajusté.
+
+Pour le développement, l’entraînement, l’évaluation et l’amélioration de ce modèle de tarification, nous utilisons également des données à caractère personnel issues de l’inscription, du profil et de l’utilisation de notre service. Selon les informations dont nous disposons, les données relatives au sexe du partenaire recherché et à l’orientation sexuelle ne sont pas utilisées dans le cadre du modèle de tarification dynamique.
+
 Nous fondons ce traitement sur la base juridique de **l’exécution du contrat** conformément à l’art. 6, al. 1, lit. b du RGPD et à l’art. 31, al. 2, lit. b de la nLPD.
+
+Le traitement des données à caractère personnel aux fins de la personnalisation de nos prix ainsi que du développement, de l’entraînement et de l’amélioration des modèles utilisés à cette fin repose sur notre intérêt légitime conformément à l’article 6, paragraphe 1, point f), du RGPD ainsi qu’à l’article 31, paragraphe 1, de la nDSG. Notre intérêt légitime consiste à adapter notre politique tarifaire et nos offres aux besoins des utilisateurs et à les optimiser en permanence.
 
 Nous n’affichons pas de publicité personnalisée provenant de fournisseurs tiers au sein de nos services.
 
@@ -274,6 +314,10 @@ Nous traitons vos données personnelles afin de
 *   enquêter sur les éventuelles violations de nos Conditions Générales d’Utilisation ou de nos Règles de la communauté,
 *   identifier ou signaler des violations potentiellement illégales,
 *   et protéger les droits et intérêts de Parship, de nos utilisateurs, parties prenantes et investisseurs.
+
+Afin de détecter et de prévenir la fraude, le spam et tout autre comportement abusif, nous utilisons également des techniques d’apprentissage automatique.
+
+À cette fin, nous traitons notamment les données fournies lors de votre inscription et dans votre profil, les informations relatives à votre utilisation de notre service, ainsi que des données techniques, par exemple celles relatives à votre appareil et à votre adresse IP. Nous utilisons également ces données et les caractéristiques qui en sont dérivées pour le développement, l’entraînement, l’évaluation et l’amélioration de nos modèles de détection.
 
 Ce traitement est effectué sur la base de notre **intérêt légitime** conformément à l’art. 6, al. 1, lit. f du RGPD et à l’art. 31, al. 1 de la nLPD. L’intérêt légitime de Parship existe notamment dans
 
@@ -352,6 +396,7 @@ Nous pouvons divulguer les données à caractère personnel que nous collectons 
     These external partners and service providers include in particular:  
     *   Fournisseurs d’infrastructure informatique et d’hébergement de sites web,
     *   Prestataires de services de paiement pour le traitement des transactions,
+    *   Prestataires de services de vérification de l’âge, notamment pour la réalisation de vérifications par carte de crédit (uniquement au UK),
     *   Prestataires de services dans le domaine du marketing, de la gestion de campagnes et des études de marché,
     *   Fournisseurs de support client et de systèmes CRM,
     *   Fournisseurs de solutions de stockage en nuage et de sécurité des données,
@@ -631,6 +676,14 @@ Les données personnelles sont conservées pendant la durée de l’abonnement P
 
 Si la limite de 5 000 chats sauvegardés est dépassée, les chats les plus anciens sont supprimés – en fonction de la date d’affichage dans le profil utilisateur (voir la section 7.7 des CGU).
 
+**Données relatives à la vérification de l’âge (uniquement au UK)**
+
+Les images du visage, les photographies de documents d’identité ainsi que les données à caractère personnel qui en sont extraites, collectées dans le cadre de la vérification biométrique de l’âge, sont supprimées au plus tard après 30 jours.
+
+Nous conservons le résultat de la vérification de l’âge ainsi que les informations supplémentaires nécessaires à la documentation et à la traçabilité de la décision de vérification pendant une période de deux ans. Cette conservation vise notamment à permettre le contrôle des décisions de vérification et le traitement d’éventuelles réclamations.
+
+Les données de carte de crédit traitées dans le cadre d’une méthode alternative de vérification de l’âge par carte de crédit ne sont traitées et conservées que pendant la durée nécessaire à la réalisation de la vérification de l’âge.
+
 **Données techniques et analytiques**
 
 **Cookies et technologies de suivi**
@@ -672,11 +725,15 @@ Nous vous recommandons donc de toujours traiter les informations sensibles avec 
 11\. Protection de la vie privée des enfants et des adolescents
 ---------------------------------------------------------------
 
-Parship **ne s’adresse pas aux enfants ou aux jeunes de moins de dix-huit (18) ans**. Nous ne collectons pas sciemment de données personnelles auprès de mineurs dans cette tranche d’âge.
+Parship s’adresse **exclusivement aux personnes âgées de dix-huit (18) ans ou plus**. **Les personnes de moins de 18 ans ne sont pas autorisées à utiliser nos services.**
 
-Si nous découvrons que les données personnelles d’une personne de moins de 18 ans ont été traitées sans le consentement vérifiable du parent ou du tuteur, nous prendrons immédiatement les mesures appropriées pour supprimer ces données.
+Afin de protéger les enfants et les adolescents et de garantir que nos services sont exclusivement utilisés par des personnes majeures, nous mettons en œuvre des mesures de vérification de l’âge.
 
-Si vous êtes un parent ou un tuteur et que vous suspectez que nous avons traité les données personnelles de votre enfant sans consentement, veuillez nous en informer en utilisant les coordonnées ci-dessous.
+Au Royaume-Uni, nous utilisons à cette fin des méthodes d’estimation et de vérification de l’âge reposant sur le traitement de données biométriques, ainsi que des méthodes alternatives sans reconnaissance faciale biométrique. Vous trouverez de plus amples informations à ce sujet à la section 3 de la présente déclaration de confidentialité.
+
+Si nous constatons que nos services sont utilisés par une personne mineure, nous prendrons les mesures appropriées pour empêcher toute utilisation ultérieure et supprimer les données à caractère personnel, sauf s’il existe des obligations légales ou d’autres motifs juridiquement admissibles justifiant leur conservation.
+
+Si vous êtes un parent ou une personne exerçant l’autorité parentale et que vous soupçonnez que votre enfant utilise nos services ou que nous traitons des données à caractère personnel concernant votre enfant, nous vous invitons à nous en informer par l’intermédiaire des moyens de contact indiqués.
 
 12\. Modifications de la présente politique de confidentialité
 --------------------------------------------------------------
