@@ -3,11 +3,13 @@ General Terms and Conditions of Use
 
 [Print or download as pdf file](https://www.eharmony.co.uk/legal/terms-conditions/)
 
-Version: 06 January 2026
+Version: 21 December 2026
 
 ****The following General Terms and Conditions of Use (“Terms and Conditions”) set out the contractual relationship between eHarmony UK Ltd., 3rd Floor, 1 Ashley Road, Altrincham, Cheshire WA14 2DT United Kingdom (“eharmony”, “us”, “our”, “we”) and its customers (“you”) when you subscribe to and use the free-of-charge and chargeable eharmony Service (defined below), whether through a mobile device, mobile application (our app) or computer.****
 
 **Our [Community Guidelines](https://www.eharmony.co.uk/communityguidelines/) form part of and apply in addition to these Terms and Conditions.**
+
+**For subscription contracts entered into on or after 1 January 2027, the [Full Pre-Contract Information](#full-pre-contract-information) is contained at the end of these Terms and Conditions.**
 
 **Please note that other provisions may apply to contracts concluded via third-party providers such as Apple or Google.**
 
@@ -101,7 +103,9 @@ Additional terms applicable to Match Unlocks:
 5.1 You can terminate your Basic Membership at any time with immediate effect by navigating to the following section in your profile: “Data & Settings” > “Manage profile” > “Profile Status”, and activating the link “here”; confirming the termination by entering your personal password. Otherwise, we will continue to provide you with the Service unless: (i) we end your subscription in accordance with these Terms and Conditions; or (ii) your account is inactive for twenty-four months following your last log-in.  
 If your Basic Membership has active virtual goods (e.g., Match Unlocks), you must communicate any termination to us in writing, e.g., by email to [support@eharmony.co.uk](mailto:support@eharmony.co.uk). Please make sure to provide the email address connected to your account or profile ID, as well as your service password (not login password). If you delete your Basic Membership, any previously purchased virtual goods (e.g., Match Unlocks) will also be deleted, and existing payment obligations will remain in place, subject to applicable cancellation rights (see Clause 11).
 
-5.2 To terminate your Premium Membership that you purchased on our website, you will need to notify us by either: (1) logging in to the website and navigating in your profile to: “Data & Settings” > “Manage profile” > “Amend subscription”, or (2) writing to us using the contact details provided below in Clause 16. Subject to Clause 5.5 and Clause 11 below, any termination of your subscription will not take effect until the end of the agreed minimum term (and, as such, you will not be entitled to any refund). Thus, in order to make sure that your Premium Membership does not automatically extend, you must tell us that you want to terminate your subscription before the end of your then-current subscription term. See also Clause 5.3 below. Any applicable payment obligations (either from the Premium Membership or with respect to virtual goods) remain in place notwithstanding termination of your Premium Membership.  
+5.2 To terminate your Premium Membership that you purchased on our website, you will need to notify us by either: (1) logging in to the website and navigating in your profile to: “Data & Settings”
+
+\> “Manage profile” > “Amend subscription”, or (2) writing to us using the contact details provided below in Clause 16. Subject to Clause 5.5, Clause 11 and any statutory cancellation or refund rights you may have, any termination of your subscription will not take effect until the end of the agreed minimum term (and, as such, you will not be entitled to any refund). Thus, in order to make sure that your Premium Membership does not automatically extend, you must tell us that you want to terminate your subscription before the end of your then-current subscription term. See also Clause 5.3 below. Any applicable payment obligations (either from the Premium Membership or with respect to virtual goods) remain in place notwithstanding termination of your Premium Membership.  
 To authenticate your identity and your termination request, you must include the following information in your termination notification:  
   
 (1.) the email address registered in your profile, or your profile ID, and  
@@ -210,7 +214,7 @@ These Terms and Conditions shall be governed by, and construed in accordance wit
 ----------------------------------------------------------
 
 11.1 Right to Cancel  
-You have the right to cancel your contract, without reason, within 14 days from the date on which we sent you an email confirmation of your purchase.  
+You have the right to cancel your contract, without reason, within 14 days from the date on which we sent you an email confirmation of your purchase (known as the “cooling-off” period).  
 To exercise your right to cancel, you must notify us using any of the contact methods detailed below:
 
 by post:  
@@ -340,3 +344,25 @@ Your service password
 (\*) Your profile ID and service password were assigned to you when you registered to eharmony. You can access these at any time in your online profile in the section entitled “My Data & Settings” > “Manage Profile”.
 
 [Print or download as pdf file](https://www.eharmony.co.uk/legal/terms-conditions/)
+
+Full Pre-Contract Information
+-----------------------------
+
+The following Full Pre-Contract Information applies to subscription contracts entered into on or after 1 January 2027. The Key Pre-Contract Information for your subscription (including your initial and renewal terms, payment amounts, billing frequency) is shown to you before you subscribe and also forms part of this information.
+
+*   Auto-renewal and ongoing payments: If you do not cancel your subscription, it will continue for the term and price you agreed to when subscribing. Please refer to your order confirmation email for details.
+*   Frequency of payments and minimum payment amount: The frequency of payments and the amount of each payment depend on the option you select when subscribing. The monthly and total price is displayed to you when subscribing. Please refer to your order confirmation email for details.
+*   Cancellation: You can cancel your subscription renewal at any time before the end of the subscription term by logging in to the website and navigating in your profile to: “Data & Settings” > “Manage profile” > “Amend subscription, or by contacting us via [Our Contact Form](https://support.eharmony.com/app/answers/detail/p/4/baseurl/www.eharmony.co.uk/baseprotocol/http/a_id/371), via email at [support@eharmony.co.uk](mailto:support@eharmony.co.uk) or via post to:  
+      
+    eHarmony UK Ltd., Customer Care 3rd Floor, 1 Ashley Road Altrincham, Cheshire, WA14 2DT, United Kingdom  
+    
+*   Reminder notice: We will send you a reminder notice via email 60 days before each renewal of your subscription.
+*   Right to cancel the contract during the initial cooling-off period: You have a right to cancel your subscription during the initial cooling-off period. This period begins the day you purchase your subscription and ends 14 days after purchase. To exercise this right, you can contact us via [our Contact Form](https://support.eharmony.com/app/answers/detail/p/4/baseurl/www.eharmony.co.uk/baseprotocol/http/a_id/371) or via email to [support@eharmony.co.uk](mailto:support@eharmony.co.uk). If you have not started using Premium during the cooling-off period, you will receive a full refund. If you have started using Premium and cancel during the cooling-off period, we may be entitled to retain from your refund a reasonable amount for the part of your Premium Membership already provided to you. This is also explained to you when subscribing.
+*   Main characteristics of the product: Depending on which product you select when subscribing, a Premium Membership includes regularly updated matches, access to unblurred photos, the ability to communicate with other members, and a detailed personality profile.
+*   Name and contact information for the trader: eHarmony UK Ltd., 3rd Floor, 1 Ashley Road, Altrincham, Cheshire WA14 2DT United Kingdom. Email: [support@eharmony.co.uk](mailto:support@eharmony.co.uk).
+*   Payment and provision: Payment is made using your selected payment method, in accordance with your subscription details. Your Premium Membership is activated following purchase and is provided online through your eharmony account.
+*   Complaints: Should you have any complaints about your subscription, our customer care will review and respond to your complaint. Please contact our customer care using [our Contact Form](https://support.eharmony.com/app/answers/detail/p/4/baseurl/www.eharmony.co.uk/baseprotocol/http/a_id/371), via email at [support@eharmony.co.uk](mailto:support@eharmony.co.uk) or via post to:  
+      
+    eHarmony UK Ltd., Customer Care 3rd Floor, 1 Ashley Road, Altrincham, Cheshire WA14 2DT, United Kingdom  
+    
+*   Your statutory rights: Under the Consumer Rights Act 2015, you are entitled to a service that is as described, fit for purpose and of satisfactory quality. If content provided under your Premium Membership is faulty, you are entitled to a repair or replacement, or potentially a full or partial refund if the fault cannot be remedied within a reasonable time and without significant inconvenience. If faulty content damages your device due to our failure to exercise reasonable care and skill, you may be entitled to repair or compensation.
